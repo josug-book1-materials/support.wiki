@@ -8,7 +8,7 @@
 # source $HOME/venv/bin/activate
 (venv)$ cd $HOME
 (venv)$ VERSION=v1.8.2
-(venv)$ wget https://github.com/josug-book1-materials/chapter11/blob/master/modules/$VERSION/nova_compute.py
+(venv)$ wget https://raw.githubusercontent.com/josug-book1-materials/chapter11/master/modules/$VERSION/nova_compute.py
 ```
 ##### 2. nova_computeモジュールの配置
 ```
