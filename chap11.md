@@ -1,6 +1,9 @@
 [Home](Home)
 
 # 11章 Ansibleを利用した構成管理の自動化
+
+* [nova_computeモジュールのパッチ適用版の適用方法](chap11/nova_compute_patch)
+
 ## 11.2.1　Ansibleのインストール
 本章執筆時点（2014/10）のnova_computeモジュールは、管理対象となるOpenStack の環境に依存した問題を含んでいます。この問題を解消するパッチを適用したnova_computeモジュールと適用方法は以下の通りです。
 
