@@ -115,10 +115,10 @@ Ansible を実行するサーバー (step-server) で本編のプレイブック
 
 バックアップされているかを確認するには、dbs サーバーにログインして、
 バックアップ用のボリュームディスクをマウントし、ファイルが作成されているかを確認します。
-```/dev/vdd
+プレイブックの中で ``/etc/fstab`` に ``/dev/vdd`` が ``/backup`` にマウントされるようにエントリーが追加されています。
 
 ```
 dbs# mount /backup
-# ls /backup
-# umount /backup
+dbs# ls /backup
+dbs# umount /backup
 ```
