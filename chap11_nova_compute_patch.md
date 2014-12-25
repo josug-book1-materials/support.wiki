@@ -1,4 +1,5 @@
-# nova_compute モジュールのパッチ適用版
+[Home](Home) | [11章](chap11)
+## nova_compute モジュールの修正版の適用方法
 
 関連章: 11.2.1　Ansibleのインストール
 
