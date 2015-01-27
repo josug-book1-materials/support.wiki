@@ -6,7 +6,7 @@
  * 第2節 SUSE Cloud
  * 第3節 RDO による環境構築
  * [[第4節 DevStackによる環境構築|chap02_4]]
- * 第5節 OpenStack用仮想マシンイメージの作成
+ * [[第5節 OpenStack用仮想マシンイメージの作成|chap02_5]]
 * 第03章 OpenStackクライアント環境の整備
 * 第04章 OpenStackの基本操作
 * 第05章 ストーリーの解説と事前準備
