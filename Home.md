@@ -17,7 +17,7 @@
 * 第10章 Availability Zoneを活用した災害対策システム
 * [[第11章 Ansibleを活用した構成管理の自動化|chap11]]
 * 第12章 Fogを使ったマルチクラウドへのシステム展開
-* 第13章 Serf/Consulを用いた自律クラスター構築
+* [[第13章 Serf/Consulを用いた自律クラスター構築|chap13]]
 * [[第14章 Dockerを利用したアプリケーション展開|chap14]]
 * 第15章 動的に変化するシステムの自動テスト手法
 * 第16章 Yahoo! JapanのOpenStack活用事例
