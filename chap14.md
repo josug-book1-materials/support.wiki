@@ -5,7 +5,7 @@
 ### 14.4 コンテナーイメージによるアプリケーションの配布
 
 * p.416: リスト 14-4-2 コンテナー起動用のプレイブック ([do_docker_run.yml](https://github.com/josug-book1-materials/dockerfiles/blob/master/playbook/do_docker_run.yml))
-  * 下記の部分に修正が必要です。
+  * 下記の部分に修正が必要です。（下記には、修正済みコードを示してあります。）
   * サポートページ上のコード（[書籍に記載のURL](https://raw.githubusercontent.com/josug-book1-materials/dockerfiles/master/playbook/do_docker_run.yml)からダウンロードできるコード）は修正済みです。
 ```
   - name: install python client for docker
