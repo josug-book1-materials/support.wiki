@@ -4,6 +4,8 @@
 
 ### 11.2.1章　Ansibleのインストール
 
+* [pipを利用して特定バージョンのAnsibleをインストールする方法](chap11_install_fixed_version_by_pip)
+
 * [nova_computeモジュールの修正版の適用方法](chap11_nova_compute_patch)
   * ~~本章執筆時点（2014/10）のnova_computeモジュールは、管理対象となるOpenStackの環境に依存した問題を含んでいました。
     この問題を解消するパッチを適用したnova_computeモジュールと適用方法を説明しています。~~
