@@ -29,5 +29,9 @@
 
 対処: sudo ではなく become/become_user を使用する
 
+    [修正前]
+    sudo: yes
+    
+    [修正後]
     become: true
     become_user: root
