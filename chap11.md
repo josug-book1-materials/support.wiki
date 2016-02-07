@@ -17,3 +17,15 @@
     前提にしています。これまでの章では、/var/lib/mysql をボリューム上のパーティションに直接作成していましたので、
     準備手順を紹介しています。
 
+### 警告メッセージへの対処
+
+#### Ansible v2.0.2 を利用している場合、Playbook内でsudoを使用した場合に警告メッセージが表示される
+
+    [DEPRECATION WARNING]: Instead of sudo/sudo_user, use become/become_user and make sure 
+    become_method is 'sudo' (default). This feature will be removed in a future release. Deprecation 
+    warnings can be disabled by setting deprecation_warnings=False in ansible.cfg.
+
+対処1. sudo ではなく become/become_user を使用する
+
+    become: true
+    become_user: root
