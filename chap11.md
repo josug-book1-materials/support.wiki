@@ -21,11 +21,13 @@
 
 #### Ansible v2.0.2 を利用している場合、Playbook内でsudoを使用した場合に警告メッセージが表示される
 
+メッセージ:
+
     [DEPRECATION WARNING]: Instead of sudo/sudo_user, use become/become_user and make sure 
     become_method is 'sudo' (default). This feature will be removed in a future release. Deprecation 
     warnings can be disabled by setting deprecation_warnings=False in ansible.cfg.
 
-対処1. sudo ではなく become/become_user を使用する
+対処: sudo ではなく become/become_user を使用する
 
     become: true
     become_user: root
