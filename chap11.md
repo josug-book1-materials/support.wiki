@@ -19,7 +19,7 @@
 
 ### 参考情報 - 警告メッセージへの対処
 
-#### Ansible v2.0.2 を利用している場合、Playbook内でsudoを使用した場合に警告メッセージが表示される
+#### Ansible v2.0.2 を利用している環境で、sudoを使用した場合に警告メッセージが表示される
 
 メッセージ:
 
@@ -35,3 +35,14 @@
     [修正後]
     become: true
     become_user: root
+
+#### Ansible v2.0.2 を利用している環境、nova_computeを使用した場合に警告メッセージが表示される
+
+メッセージ:
+
+    [DEPRECATION WARNING]: nova_compute is kept for backwards compatibility but usage is discouraged.
+     The module documentation details page may explain more about this rationale.. This feature will 
+    be removed in a future release. Deprecation warnings can be disabled by setting 
+    deprecation_warnings=False in ansible.cfg.
+
+対処: Ansible v2では、OpenStack環境を操作するためのモジュールが全面刷新されています。現状では、本書で紹介しているv1系のOpenStackモジュールはの継続利用可能ですが、将来的にはサポートされなくなることが予想されますので、Ansible v2を利用する場合は[新モジュール](http://docs.ansible.com/ansible/list_of_cloud_modules.html#openstack)に移行することをおすすめします。
