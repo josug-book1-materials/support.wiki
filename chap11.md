@@ -45,4 +45,4 @@
     be removed in a future release. Deprecation warnings can be disabled by setting 
     deprecation_warnings=False in ansible.cfg.
 
-対処: Ansible v2では、OpenStack環境を操作するためのモジュールが全面刷新されています。現状では、本書で紹介しているv1系のOpenStackモジュールも併用可能ですが、将来的にはサポートされなくなることが予想されます。そこで、Ansible v2を利用する場合は[新モジュール](http://docs.ansible.com/ansible/list_of_cloud_modules.html#openstack)に移行することをおすすめします。
+対処: Ansible v2では、OpenStack環境を操作するためのモジュールが全面刷新されています。現状では、本書で紹介しているv1系のOpenStackモジュールも併用可能です(警告メッセージは無視してください)が、将来的にはサポートされなくなることが予想されます。そこで、Ansible v2を利用する場合は[新モジュール](http://docs.ansible.com/ansible/list_of_cloud_modules.html#openstack)に移行することをおすすめします。
