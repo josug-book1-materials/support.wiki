@@ -36,7 +36,7 @@
     become: true
     become_user: root
 
-#### Ansible v2.0.2 を利用している環境、nova_computeを使用した場合に警告メッセージが表示される
+#### Ansible v2.0.2 を利用している環境で、nova_computeを使用した場合に警告メッセージが表示される
 
 メッセージ:
 
