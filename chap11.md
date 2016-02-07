@@ -8,7 +8,7 @@
   * ~~本章執筆時点（2014/10）のnova_computeモジュールは、管理対象となるOpenStackの環境に依存した問題を含んでいました。
     この問題を解消するパッチを適用したnova_computeモジュールと適用方法を説明しています。~~
   * ~~管理対象となるOpenStackのバージョンがkilo以降であれば、この問題はOpenStack側で解消されていますので、本モジュールを適用する必要はありません。~~
-  * このバグは[既に修正されています])ので、本書の修正(https://github.com/ansible/ansible-modules-core/pull/250)モジュールを利用する必要はありません。
+  * このバグは[既に修正されています](https://github.com/ansible/ansible-modules-core/pull/250)ので、本書の修正モジュールを利用する必要はありません。
 
 ### 11.5.4章 データベースのバックアップ／リストアを自動化
 
