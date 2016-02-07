@@ -6,17 +6,19 @@
 
 * [pipを利用して特定バージョンのAnsibleをインストールする方法](chap11_install_fixed_version_by_pip)
 
-* [nova_computeモジュールの修正版の適用方法](chap11_nova_compute_patch)
-  * ~~本章執筆時点（2014/10）のnova_computeモジュールは、管理対象となるOpenStackの環境に依存した問題を含んでいました。
-    この問題を解消するパッチを適用したnova_computeモジュールと適用方法を説明しています。~~
-  * ~~管理対象となるOpenStackのバージョンがkilo以降であれば、この問題はOpenStack側で解消されていますので、本モジュールを適用する必要はありません。~~
-  * このバグは[既に修正済み](https://github.com/ansible/ansible-modules-core/pull/250)です。本書の修正モジュールを利用する必要はありません。
-
 ### 11.4.2章 ユーザアカウントを作成する
 
 * [pip版 Ansible v2.0.2環境で sample-11-3.yml に失敗する場合の対処方法](chap11_display_patch)
   * pip版の Ansible v2.0.2 はバグによりPlaybook内でencryptキーワードを利用することができません。
   * 尚、この不具合はAnsibleの最新のコードでは修正済みとなっています。
+
+### 11.5.1章 事前準備
+
+* [nova_computeモジュールの修正版の適用方法](chap11_nova_compute_patch)
+  * ~~本章執筆時点（2014/10）のnova_computeモジュールは、管理対象となるOpenStackの環境に依存した問題を含んでいました。
+    この問題を解消するパッチを適用したnova_computeモジュールと適用方法を説明しています。~~
+  * ~~管理対象となるOpenStackのバージョンがkilo以降であれば、この問題はOpenStack側で解消されていますので、本モジュールを適用する必要はありません。~~
+  * このバグは[既に修正済み](https://github.com/ansible/ansible-modules-core/pull/250)です。本書の修正モジュールを利用する必要はありません。
 
 ### 11.5.4章 データベースのバックアップ／リストアを自動化
 
