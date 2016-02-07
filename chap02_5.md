@@ -2,12 +2,12 @@
 
 # 2.5章 OpenStack用仮想マシンイメージの作成
 
-## 訂正
+## 2.5.2 イメージの作成とGlanceへのアップロード
 
-リスト2-5-1中で記載されている以下のURLが存在しない。
+3章の手順で、RDOの最新版パッケージ（Liberty以降）や、PIPを使って最新版のクライアントを導入した場合に、glanceでのアップロードが失敗する場合があります。この原因は、glanceコマンドがデフォルトで利用するAPIのバージョンがv1からv2に変更され、オプションの指定方法が変わっているためです。
 
-    --location=http://ftp.iij.ad.jp/pub/linux/centos/6.5/os/x86_64/
+この場合は、以下のように、v1 APIを利用するように明示してコマンドを実行します。
 
-正しくは、以下のURLになります。github上のサポートスクリプトは修正済みです。
+    glance --os-image-api-version 2 image-create
 
-    --location=http://ftp.iij.ad.jp/pub/linux/centos/6/os/x86_64/
+もしくは、http://docs.openstack.org/cli-reference/glance.html を参考に、コマンドのオプションを読み替えてください。    
