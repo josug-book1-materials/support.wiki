@@ -12,7 +12,7 @@
 
 ### 11.4.2章 ユーザアカウントを作成する
 
-* pip版 Ansible v2.0.2環境で sample-11-3.yml に失敗する場合
+* pip版 Ansible v2.0.2環境で sample-11-3.yml に失敗する場合の対処方法(chap11_display_patch)
   * pip版の Ansible v2.0.2 はバグによりPlaybook内でencryptキーワードを利用することができません。
   * 尚、この不具合はAnsibleの最新のコードでは修正済みとなっています。
 
